@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "name": "My Licensed Library",
+  "rights": {
+    "statement": "All titles in this catalog are owned by, or licensed to, Example Studio Ltd. for streaming in the app.",
+    "licensor": "Example Studio Ltd."
+  },
+  "titles": [
+    {
+      "id": "film-001",
+      "type": "movie",
+      "title": "Replace Me: A Film I Own",
+      "synopsis": "Describe your movie here.",
+      "year": 2024,
+      "durationMinutes": 95,
+      "rating": "PG",
+      "genres": ["Drama"],
+      "license": "owned",
+      "posterUrl": "https://YOUR-CDN/posters/film-001.jpg",
+      "backdropUrl": "https://YOUR-CDN/backdrops/film-001.jpg",
+      "playback": { "url": "https://YOUR-CDN/video/film-001/master.m3u8", "mimeType": "application/x-mpegURL" }
+    },
+    {
+      "id": "show-001",
+      "type": "series",
+      "title": "Replace Me: A Series I Own",
+      "synopsis": "Describe your series here.",
+      "year": 2025,
+      "genres": ["Documentary"],
+      "license": "licensed",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "id": "s1e1", "number": 1, "title": "Pilot", "synopsis": "First episode.", "durationMinutes": 42,
+              "playback": { "url": "https://YOUR-CDN/video/show-001/s1e1/master.m3u8" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
